@@ -5,6 +5,7 @@ Landing page and gallery for my interactive web experiments, simulations, games,
 ## Featured Projects
 
 - **PDE Patterns** — Real-time 2D pattern-forming PDE simulation on the GPU (WebGPU, TypeScript, Vue 3)
+- **Fractal Browser** — Real-time, infinitely zoomable fractal explorer on the GPU (WebGPU, TypeScript, Vue 3)
 - **Solar-JS** — N-body gravitational solar system & galaxy collision simulation (TypeScript, Canvas 2D)
 - **Ants-JS** — Ant colony foraging & pheromone trail simulation (TypeScript)
 - **PyRocket** — 2D self-landing rocket simulation (TypeScript)
